@@ -1,4 +1,3 @@
 pandas
 streamlit
 scikit-learn
-```[cite: 10]
